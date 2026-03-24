@@ -1,0 +1,35 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 测试与覆盖率
+*.test
+*.out
+coverage.html
+coverage.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 本地环境变量
+.env
+.env.*
+!.env.example
+
+# 运行时数据与日志
+data/
+*.log
+
+# 本地数据库文件（如果后续引入）
+*.db
+*.sqlite
+*.sqlite3
+
+# OS 文件
+.DS_Store
+Thumbs.db

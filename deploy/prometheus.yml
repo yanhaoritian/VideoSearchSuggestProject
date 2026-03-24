@@ -1,0 +1,15 @@
+# 本地开发：Prometheus 抓取 Go 服务 /metrics
+# 启动：prometheus --config.file=prometheus.yml
+# Windows Docker 内抓宿主机：用 host.docker.internal:8080
+global:
+  scrape_interval: 10s
+  evaluation_interval: 10s
+
+scrape_configs:
+  - job_name: video-search-go
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - localhost:8080
+        labels:
+          service: video-search
